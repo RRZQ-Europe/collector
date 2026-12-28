@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="646" height="250" viewBox="0 0 646 250">
+  <rect x="43" y="43" width="560" height="164" rx="24" fill="black" stroke="#a6a6a6" stroke-width="4"/>
+  <g stroke="#65bcff" stroke-width="9" stroke-linejoin="round" fill="none">
+    <rect x="83" y="84" width="98" height="70" rx="8"/>
+    <path d="M71 168h122" stroke-linecap="round"/>
+  </g>
+  <g fill="white" font-family="Arial, sans-serif">
+    <text x="215" y="102" font-size="35" letter-spacing="2">GET</text>
+    <text x="212" y="170" font-size="60" font-weight="bold">macOS App</text>
+  </g>
+</svg>
