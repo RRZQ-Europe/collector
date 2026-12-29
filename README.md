@@ -4,11 +4,8 @@
 
 Collector helps you keep track of what you own and what you’re still looking for. Create a collection, choose the fields that matter to you, and mark each item as **Owned** or **Wanted**. Everything works offline. If you want to share a collection across devices, you can run your own sync server.
 
-<!-- Replace https://github.com/OWNER/REPOSITORY with the repository URL.
-     Attach collector.apk and collectorAPI.zip to the latest GitHub release.
-     Add the iOS and macOS links when available. -->
 <p>
-  <a href="https://github.com/OWNER/REPOSITORY/releases/latest/download/collector.apk"><img src="docs/images/download-apk.svg" alt="Download Collector for Android (APK)" height="44"></a>
+  <a href="https://github.com/RRZQ-Europe/collector/releases/latest/download/Collector-1.0.apk"><img src="docs/images/download-apk.svg" alt="Download Collector for Android (APK)" height="44"></a>
 </p>
 
 ## Download
@@ -68,6 +65,10 @@ Skip this section if you only want to use Collector offline.
 ## MacOS
 
 This app was intentionally built without a paid Apple Developer certificate. After dragging it into your Applications folder, you can allow it to run on first launch via System Settings → Privacy & Security → "Open Anyway" (or by running xattr -cr /Applications/Collector.app in the Terminal).
+
+## RestAPI
+
+API documentation can be found [here](https://github.com/RRZQ-Europe/collector/tree/main/RestAPI)
 
 ## Troubleshooting
 
