@@ -12,11 +12,11 @@ Collector helps you keep track of what you own and what you’re still looking f
 </p>
 
 ## Download
-[Download the sync server (ZIP)](https://github.com/OWNER/REPOSITORY/releases/latest/download/collectorAPI.zip)
-
 - **Android:** [Download Collector.apk](https://github.com/RRZQ-Europe/collector/releases/latest/download/Collector-1.0.apk)
 - **macOS:** [Download Collector.dmg](https://github.com/RRZQ-Europe/collector/releases/latest/download/Collector-1.0.dmg)
-- **RestAPI:** [Download Collector.dmg](https://github.com/RRZQ-Europe/collector/releases/latest/download/collectorAPI-1.0.zip)
+- **RestAPI:** [Download collectorAPI.zip](https://github.com/RRZQ-Europe/collector/releases/latest/download/collectorAPI-1.0.zip)
+
+[Download the sync server (ZIP)](https://github.com/OWNER/REPOSITORY/releases/latest/download/collectorAPI.zip)
 
 ## Features
 
@@ -41,7 +41,7 @@ Skip this section if you only want to use Collector offline.
 > **Hosting compatibility**  
 > InfinityFree may return a browser verification page to the app. A successful browser check alone does not confirm that the app can sync. If the app receives HTML instead of JSON, see [Troubleshooting](#troubleshooting).
 
-1. Download the [sync server ZIP](https://github.com/OWNER/REPOSITORY/releases/latest/download/collectorAPI.zip) and extract it.
+1. Download the [sync server ZIP](https://github.com/RRZQ-Europe/collector/releases/latest/download/collectorAPI-1.0.zip) and extract it.
 2. Create an [InfinityFree account](https://www.infinityfree.com/) and a hosting account. Note your domain or subdomain.
 3. In the hosting control panel, create a MySQL database. Save the database host, database name, username, and password.
 4. Enter those values in `config.php`. Keep the configured file private.
